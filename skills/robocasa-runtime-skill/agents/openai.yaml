@@ -1,0 +1,4 @@
+interface:
+  display_name: "RoboCasa Runtime Skill"
+  short_description: "Operate RoboCasa Runtime safely."
+  default_prompt: "Use $robocasa-runtime-skill to work with RoboCasa Runtime sessions, lifecycle design, observation/control loops, viewer debugging, or agent-facing runtime skills."

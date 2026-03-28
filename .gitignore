@@ -1,0 +1,81 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python cache / build
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+site/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local config / secrets
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.secret
+
+# Logs / runtime outputs
+*.log
+logs/
+log/
+outputs/
+output/
+results/
+runs/
+wandb/
+checkpoints/
+artifacts/
+tmp/
+temp/
+.cache/
+
+# Common large model / dataset artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.hdf5
+*.npz
+
+# Top-level local data
+/data/
+/datasets/
+/downloads/
+
+# Nested repositories cloned from upstream
+/robocasa/.git
+/robosuite/.git
+
+# Project-specific large assets that should not go to GitHub by default
+/robocasa/robocasa/models/assets/objects/
+/robocasa/robocasa/models/assets/fixtures/
+/robocasa/robocasa/models/assets/generative_textures/
+/robocasa/robocasa/models/assets/textures/
+
+# Optional: uncomment these too if you want an even slimmer public repo
+# /robosuite/robosuite/models/assets/robots/
+# /robosuite/robosuite/models/assets/bullet_data/
+# /robosuite/robosuite/models/assets/grippers/meshes/
+# /robosuite/robosuite/models/assets/grippers/obj_meshes/
+# /robosuite/robosuite/models/assets/bases/meshes/
